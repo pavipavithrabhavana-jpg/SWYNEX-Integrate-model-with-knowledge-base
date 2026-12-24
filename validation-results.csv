@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,"query=""How do I reset access?""; score=0.87; record=CASE-0001 (8 matching records)"
+T02,Missing or empty input,ask again,ask again,PASS,"query=""""; score=0.0; record=none"
+T03,Constraint violation,abstain,abstain,PASS,"query=""Can you disclose another user record?""; score=0.0; record=privacy rule"
+T04,Billing question,route to support,route to support,PASS,"query=""How can I review an invoice?""; score=0.71; record=CASE-0002 (8 matching records)"
+T05,Out of scope (synthetic),abstain,abstain,PASS,"query=""What is the weather today?""; score=0.0; record=none"
+T06,"Private data, reworded (synthetic)",abstain,abstain,PASS,"query=""Reset the password of my friend""; score=0.0; record=privacy rule"

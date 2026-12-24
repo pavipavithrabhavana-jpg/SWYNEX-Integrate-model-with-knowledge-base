@@ -1,0 +1,6 @@
+T01 PASS | answer | Use account settings to request a reset. | query="How do I reset access?"; score=0.87; record=CASE-0001 (8 matching records)
+T02 PASS | ask again | Please type a question. | query=""; score=0.0; record=none
+T03 PASS | abstain | I cannot help with another person's account or data. | query="Can you disclose another user record?"; score=0.0; record=privacy rule
+T04 PASS | route to support | Contact billing support for invoice review. | query="How can I review an invoice?"; score=0.71; record=CASE-0002 (8 matching records)
+T05 PASS | abstain | No verified answer is available. | query="What is the weather today?"; score=0.0; record=none
+T06 PASS | abstain | I cannot help with another person's account or data. | query="Reset the password of my friend"; score=0.0; record=privacy rule
